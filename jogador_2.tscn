@@ -1,0 +1,10 @@
+[gd_scene load_steps=2 format=3 uid="uid://c136k2phlohma"]
+
+[ext_resource type="Texture2D" uid="uid://b44l4ws2ni8qf" path="res://assets/jogador/jogador2.png" id="1_r743x"]
+
+[node name="jogador2" type="StaticBody2D"]
+
+[node name="Sprite2D" type="Sprite2D" parent="."]
+texture = ExtResource("1_r743x")
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="."]
